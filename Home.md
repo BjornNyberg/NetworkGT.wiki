@@ -9,7 +9,8 @@ This wiki page contains information regarding the installation, tools, user-guid
 ## Citation
 Nyberg, B., Nixon, C.W., Sanderson, D.J., 2018, NetworkGT: A GIS tool for geometric and topological analyses of two-dimensional fracture networks. Geosphere, v. 14, no. 4, doi:10.1130/GES01595.1.
 
-## Report Errors, Bugs or Feature Requests
+## Questions or need help?
+
 To report errors, bugs or request new features please submit those [here.](https://github.com/BjornNyberg/NetworkGT/issues)
 
-
+For additional assistance please directly contact Bjorn Nyberg at bjorn.nyberg@uib.no
