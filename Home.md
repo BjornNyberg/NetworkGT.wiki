@@ -2,9 +2,12 @@
 
 **Note - This wiki is currently under construction**
 
-This wiki page contains information regarding the installation, tools, user-guide, workflows and practicals of NetworkGT. The current user guide can be found [here.](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)
+This wiki page contains information regarding the installation, tools, user-guide, workflows and practicals of NetworkGT. 
 
-## Citation
+| Install  | User Guide | Workflow |
+| ------------- | ------------- | ------------- |
+| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/wiki/Installation)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="100" height="100">](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="80">](https://github.com/BjornNyberg/NetworkGT/wiki/Workflow) |
+
 Nyberg, B., Nixon, C.W., Sanderson, D.J., 2018, NetworkGT: A GIS tool for geometric and topological analyses of two-dimensional fracture networks. Geosphere, v. 14, no. 4, doi:10.1130/GES01595.1.
 
 ## Questions or need help?
