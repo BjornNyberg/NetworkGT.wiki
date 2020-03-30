@@ -2,7 +2,7 @@
 
 **Note - This wiki is currently under construction**
 
-This wiki page contains information regarding the installation, tools, user-guide and practicals of NetworkGT.
+This wiki page contains information regarding the installation, tools, user-guide, workflows and practicals of NetworkGT. The current user guide can be found [here.](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)
 
 <img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Graphical_Abstract.png" width="600" height="350">
 
