@@ -1,4 +1,4 @@
-# **Papers**
+## **Papers**
 ## Applied
 
 C.K. Morley, H. Binazirnejad,
@@ -37,5 +37,10 @@ https://doi.org/10.1016/j.jsg.2018.04.011.
 Peacock, D. C. P., Sanderson, D. J., Bastesen, E., Rotevatn, A., and
 Storstein, T. H.: Causes of bias and uncertainty in fracture network analysis, J. Nor. Geol., in press, 2019.
 
-# **Dissertations**
+## **Dissertations**
 
+
+## Other examples?
+Do you have other examples that you would like to share? If so, we would love to hear of them! 
+
+Please contact Bjorn Nyberg at bjorn.nyberg@uib.no
