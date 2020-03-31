@@ -6,7 +6,7 @@ This wiki page contains information regarding the installation, tools, user-guid
 
 Please use one of the links below to get started!
 
-| Installation | User Guide | Workflow |
+| Installation | User Guide | Tools |
 | ------------- | ------------- | ------------- |
 | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/wiki/Installation)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="100" height="100">](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/NetworkGT/wiki/Workflow) |
 
