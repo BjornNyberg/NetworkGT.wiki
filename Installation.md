@@ -1,8 +1,8 @@
 ## Installation
 
-1. Please **download and install** an appropriate **QGIS** version from the main website [here.](https://qgis.org/)
-2. If you wish to use 1D flow simulations then **download and install** an appropriate **Gmsh** version [here.](http://gmsh.info/) Gmsh is used by PorePy to define the mesh of a fracture network.
-3. **Run the QGIS application.** If you have admin rights, then right-click the QGIS application and select "Run as administrator".
+1. **Download and install QGIS**  from the official [website.](https://qgis.org/)
+2. If you wish to use 1D flow simulations, **download and install Gmsh** available [here.](http://gmsh.info/)
+3. **Run the QGIS application.** If you have admin access, right-click -> "Run as administrator".
 4. **Install NetworkGT via the Plugin Manager.** Plugins -> Manage and Install Plugins... -> search "NetworkGT" -> Install Plugin. 
 5. **Activate the Processing Toolbox.** View -> Panels -> Processing Toolbox Panel. 
 
