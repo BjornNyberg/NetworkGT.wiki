@@ -22,6 +22,7 @@ Please install the following dependencies:
 * 'scipy'
 * 'scikit-image'
 * 'cython'
+* 'sympy'
 * 'pandas==0.25.1'
 * 'plotly==3.3.0' 
 * 'meshio == 2.3.8'
