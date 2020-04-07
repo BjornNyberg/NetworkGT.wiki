@@ -29,5 +29,5 @@ Please install the following dependencies:
 ***
 7. Find NetworkGT in the Processing Toolbox Panel and select **NetworkGT -> Configure -> Configure NetworkGT**
 8. A pop-up window will be displayed warning the user that python modules will be installed. **Select 'No'**
-9. A second pop-up window will ask if Gmsh should be configured. If Gmsh was downloaded in step 2., **select 'Yes' and find the gmsh.exe or gmsh.dmg file.**
+9. A second pop-up window will ask if Gmsh should be configured. If Gmsh was downloaded in step 2., **select 'Yes' and find the gmsh.exe or gmsh.app file.**
 10. NetworkGT is now installed!
