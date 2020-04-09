@@ -6,9 +6,9 @@ This wiki page contains information regarding the installation, tools, user-guid
 
 Please use one of the links below to get started!
 
-| Installation | User Guide | Tools |
-| ------------- | ------------- | ------------- |
-| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/wiki/Installation)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/NetworkGT/wiki/Tools) |
+| Installation | User Guide | Tools | Article |
+| ------------- | ------------- | ------------- | ------------- |
+| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/wiki/Installation)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/NetworkGT/blob/master/QGIS/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/NetworkGT/wiki/Tools) | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Read.jpg" width="100" height="60">](https://pubs.geoscienceworld.org/gsa/geosphere/article/531129/networkgt-a-gis-tool-for-geometric-and-topological) |
 
 ***  
 **The NetworkGT Team** <br />
