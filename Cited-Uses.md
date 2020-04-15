@@ -1,41 +1,18 @@
 ## **Papers**
 ## Applied
 
-C.K. Morley, H. Binazirnejad,
-Investigating polygonal fault topological variability: Structural causes vs image resolution,
-Journal of Structural Geology,
-Volume 130,
-2020,
-103930,
-ISSN 0191-8141,
-https://doi.org/10.1016/j.jsg.2019.103930.
+Morley, C.K., Binazirnejad, H., 2020. Investigating polygonal fault topological variability: Structural causes vs image resolution. Journal of Structural Geology 130, 103930. https://doi.org/10.1016/j.jsg.2019.103930.
 
-Bai, Q., & Tu, S. (2019). A General Review on Longwall Mining-Induced Fractures in Near-Face Regions. Geofluids, 2019, 3089292. https://doi.org/10.1155/2019/3089292
+Bai, Q., & Tu, S. 2019. A General Review on Longwall Mining-Induced Fractures in Near-Face Regions. Geofluids. 3089292. https://doi.org/10.1155/2019/3089292
 
-AKIN ÖMER,EROĞLU AHMET,DEMİREL HANDE (2020) Açık Kaynak Kodlu Ağ Analiz Algoritmaları ve Arazi Örtüsü/Kullanımı Simülatörü
-Harita Dergisi, No. 163, s. 29-37, ISSN: 1300-5790
+EÖmer, A.K.I.N., EROĞLU, A., DEMİREL, H., 2020. Açık Kaynak Kodlu Ağ Analiz Algoritmaları ve Arazi Örtüsü/Kullanımı Simülatörü. Harita Dergisi, 163, 29-37.
 
 ## Theory 
-David J. Sanderson, Casey W. Nixon,
-Topology, connectivity and percolation in fracture networks,
-Journal of Structural Geology,
-Volume 115,
-2018,
-Pages 167-177,
-ISSN 0191-8141,
-https://doi.org/10.1016/j.jsg.2018.07.011.
+Sanderson, D.J., and Nixon, C.W., 2018. Topology, connectivity and percolation in fracture networks. Journal of Structural Geology 115, 167-177, https://doi.org/10.1016/j.jsg.2018.07.011.
 
-David J. Sanderson, David C.P. Peacock, Casey W. Nixon, Atle Rotevatn,
-Graph theory and the analysis of fracture networks,
-Journal of Structural Geology,
-Volume 125,
-2019,
-Pages 155-165,
-ISSN 0191-8141,
-https://doi.org/10.1016/j.jsg.2018.04.011.
+Sanderson, D.J., Peacock, D.C.P., Nixon, C.W., Rotevatn, A., 2019. Graph theory and the analysis of fracture networks. Journal of Structural Geology 125, 155-165, https://doi.org/10.1016/j.jsg.2018.04.011.
 
-Peacock, D. C. P., Sanderson, D. J., Bastesen, E., Rotevatn, A., and
-Storstein, T. H.: Causes of bias and uncertainty in fracture network analysis, J. Nor. Geol., in press, 2019.
+Peacock, D.C.P., Sanderson, D.J., Bastesen, E., Rotevatn, A., Storstein, T.H., 2019. Causes of bias and uncertainty in fracture network analysis. Journal of Norwegian Geology 99. https://dx.doi.org/10.17850/njg99-1-06
 
 ## **Dissertations**
 
