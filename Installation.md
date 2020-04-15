@@ -1,3 +1,5 @@
+<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/NetworkGT_Logo1.png" width="500">
+
 ## Installation
 
 1. **Download and install QGIS**  from the official [website.](https://qgis.org/)
