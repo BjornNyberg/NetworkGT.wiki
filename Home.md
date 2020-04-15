@@ -1,4 +1,4 @@
-<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/NetworkGT_Logo1.png">
+<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/NetworkGT_Logo1.png" width="500">
 
 ## Welcome to the NetworkGT wiki!
 
