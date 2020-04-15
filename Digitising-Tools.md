@@ -1,5 +1,7 @@
 <img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/DigitisingWorkflow.png" width="500">
+
 _Above: Suggested workflow for digitising a topologically consistent fracture network._
+
 ***
 
 # Automated Fracture Digitisation
