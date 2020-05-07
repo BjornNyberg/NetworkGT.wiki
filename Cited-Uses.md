@@ -1,6 +1,8 @@
 ## **Papers**
 ## Applied
 
+Weismüller, C., Prabhakaran, R., Passchier, M., Urai, J. L., Bertotti, G., and Reicherter, K.: Mapping the fracture network in the Lilstock pavement, Bristol Channel, UK: manual versus automatic, Solid Earth Discuss., https://doi.org/10.5194/se-2020-67, in review, 2020.
+
 Onyedika Anthony Igbokwe, Mathias Mueller, Giovanni Bertotti, Jithender J. Timothy, Obinna Abah, Adrian Immenhauser,
 Morphology and topology of dolostone lithons in the regional Carboneras Fault Zone, Southern Spain,
 Journal of Structural Geology,2020, 104073, https://doi.org/10.1016/j.jsg.2020.104073.
