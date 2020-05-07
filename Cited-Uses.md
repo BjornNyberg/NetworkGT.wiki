@@ -1,6 +1,10 @@
 ## **Papers**
 ## Applied
 
+Onyedika Anthony Igbokwe, Mathias Mueller, Giovanni Bertotti, Jithender J. Timothy, Obinna Abah, Adrian Immenhauser,
+Morphology and topology of dolostone lithons in the regional Carboneras Fault Zone, Southern Spain,
+Journal of Structural Geology,2020, 104073, https://doi.org/10.1016/j.jsg.2020.104073.
+
 Morley, C.K., Binazirnejad, H., 2020. Investigating polygonal fault topological variability: Structural causes vs image resolution. Journal of Structural Geology 130, 103930. https://doi.org/10.1016/j.jsg.2019.103930.
 
 Bai, Q., & Tu, S. 2019. A General Review on Longwall Mining-Induced Fractures in Near-Face Regions. Geofluids. 3089292. https://doi.org/10.1155/2019/3089292
