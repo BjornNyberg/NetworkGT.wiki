@@ -14,7 +14,7 @@ Please use one of the links below to get started!
 
 ***  
 **The NetworkGT Team** <br />
-Bjorn Nyberg, Casey Nixon, Alessio Fumagalli
+Bjorn Nyberg, Casey Nixon, Alessio Fumagalli, Dave Sanderson
 
 ### Citation
 Nyberg, B., Nixon, C.W., Sanderson, D.J., 2018. NetworkGT: A GIS tool for geometric and topological analyses of two-dimensional fracture networks. Geosphere 14(4), 1618-1634. https://doi:10.1130/GES01595.1.
