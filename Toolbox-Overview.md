@@ -9,4 +9,7 @@ NetworkGT consists of 5 seperate steps that involve:
 
 <img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Graphical_Abstract-01.png" width="800">
 
+## User Guide
+The user guide is currently under construction.
+
 
