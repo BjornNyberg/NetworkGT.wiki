@@ -27,7 +27,7 @@ The user guide is currently under construction and will contain a list of videos
 
 ***
 # External Applications
-This section contains a list of external scripts or methodology that build on the NetworkGT plugin. We have not tested these applications and cannot guarentee that they are updated.
+This section contains a list of external scripts or methodology that build on the NetworkGT plugin. We are not the developers of these packages and cannot guarantee that they are updated or work as intended. 
 
 1. [Georef Fracture Traces](https://github.com/ElcoLuijendijk/georef_fracture_traces) - Project 3D fracture networks onto a 2D georeferenced plane for use in NetworkGT.
 2. [Fracture Analysis 2D](https://github.com/nialov/fracture-analysis-kit-2d) - Cacluate cross-cutting and abutting relationships from the results obtained by NetworkGT.
