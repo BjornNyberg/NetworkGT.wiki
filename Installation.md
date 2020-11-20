@@ -26,7 +26,7 @@ Please install the following dependencies:
 * 'cython'
 * 'sympy'
 * 'pandas==0.25.1'
-* 'plotly==3.3.0' 
+* 'plotly==4.12.0' 
 * 'meshio == 2.3.8'
 ***
 7. Find NetworkGT in the Processing Toolbox Panel and select **NetworkGT -> Configure -> Configure NetworkGT**
