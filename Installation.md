@@ -12,10 +12,11 @@
 6. Find NetworkGT in the Processing Toolbox Panel and select **NetworkGT -> Configure -> Configure NetworkGT**
 7. A pop-up window will be displayed warning the user that python modules will be installed. **Select 'Yes'**
 8. A second pop-up window will ask if Gmsh should be configured. If Gmsh was downloaded in step 2., **select 'Yes' and find the gmsh.exe file.**
-9. NetworkGT is now installed!
+9. A third pop-up window will ask if Plotly Studio should be configured. If interactive plots are desired, sign up for a free Plotly Studio account and generate a username and API key [here.](https://chart-studio.plotly.com/settings/api#/). Select 'Yes' and enter the username and API key above. 
+10. NetworkGT is now installed!
 
 ## Mac OS or Manual
-6. **Install the necessary python modules manually.** See the official Python instructions [here.](https://packaging.python.org/tutorials/installing-packages/)
+6. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
 
 Please install the following dependencies: 
 ***
@@ -31,4 +32,5 @@ Please install the following dependencies:
 ***
 7. Find NetworkGT in the Processing Toolbox Panel and select **NetworkGT -> Configure -> Configure NetworkGT**
 8. A pop-up window will ask if Gmsh should be configured. If Gmsh was downloaded in step 2., **select 'Yes' and find the gmsh.exe or gmsh.app file.**
-9. NetworkGT is now installed!
+9. A third pop-up window will ask if Plotly Studio should be configured. If interactive plots are desired, sign up for a free Plotly Studio account and generate a username and API key [here](https://chart-studio.plotly.com/settings/api#/). Select 'Yes' and enter the username and API key above. 
+10. NetworkGT is now installed!
