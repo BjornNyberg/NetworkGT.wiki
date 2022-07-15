@@ -44,7 +44,7 @@ In the Hartland Fracture Network, we observe a power-law distribution in the siz
 ***
 
 ### 2. Fracture Orientations
-Another important parameter to analyze is the Rose Diagram that may provide further insightful information to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
+Another important parameter to analyze is the Rose Diagram that may provide further insightful to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
 
     1. Equal Area -> checked
     2. Percentage -> checked
