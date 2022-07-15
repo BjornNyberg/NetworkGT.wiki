@@ -122,7 +122,7 @@ To create this grid, use the 'Contour Grid' tool found under the '2. Sampling' t
 
 This says that each grid will be 100mx100m with a search radius from each centroid of 320m which is 2x the fracture network spacing calculated above.  
 
-***_Note - We recommend starting with a search radius that is 2x the fracture network spacing although this needs to be adjusted on a case to case basis for artifcats_***
+***_Note - We recommend starting with a search radius that is 2x the fracture network spacing although this needs to be adjusted on a case to case basis._***
 
 ![Media5 (2)](https://user-images.githubusercontent.com/37108459/179209085-ff8dc31a-617d-455d-90d4-17fcb0b7734c.gif)
 ***
