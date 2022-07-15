@@ -76,7 +76,7 @@ This will create one line frequency plot at each line. Note that sample #4 runni
 
 Now that we have established an inital set of geometrical analyses, we will analyse the topology of the fracture network.
 
-### Branches and Nodes
+### 1. Branches and Nodes
 The topology of a fracture network shows information about the arrangment of fractures within a network and its connectivity. To create this information, we first need to split the dataset into a series of branches and nodes. This is achived by the 'Branches and Nodes' tool found within the 4. Topology toolbox. Use the following options:
 
     1. Network -> Fracture Network
@@ -88,7 +88,7 @@ The sample area lets the algorithm know which area to analyze. The interpretatio
 
 ![Media3 (1)](https://user-images.githubusercontent.com/37108459/179208985-30242a40-f547-49d4-b1f9-7c88a007a9b9.gif)
 ***
-### Topological Parameters
+### 2. Topological Parameters
 Once the branches and nodes have been created, we can analyze the statistics and plot the information on ternary plots using the 'Topology Parameters' tool found within the 4. Topology toolbox. Use the following options:
 
     1. Nodes -> Nodes
@@ -103,7 +103,7 @@ Great now we have an initial topological analysis of the Hartland Fracture Netwo
 ## Spatial Analysis
 While the steps above helped us to get an understanding of the study region, we may be interested in more detail on spatial distribution of geometrical and topological parameters within a fracture network. This is also an important step towards simulating fluid flow across a fracture network. 
 
-### Contour Grid
+### 1. Contour Grid
 **Task 1.** The [contour grid](https://github.com/BjornNyberg/NetworkGT/wiki/2.-Sampling-Methods) creates an equally spaced rectangular grid for visualization with each grid containing search radius from it centroid point. This search radius is used to create a circular overlapping sampling area to measure the spatial geometrical and topological variability within a fracture network.
 
 To create this grid, use the 'Contour Grid' tool found under the '2. Sampling' toolbox. Use the following options:
@@ -121,7 +121,7 @@ _Note2 - We recommend starting with a search radius that is 2x the fracture netw
 
 ![Media5 (2)](https://user-images.githubusercontent.com/37108459/179209085-ff8dc31a-617d-455d-90d4-17fcb0b7734c.gif)
 ***
-### Branches and Nodes
+### 2. Branches and Nodes
 Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
 
     1. Network -> Fracture Network
@@ -131,7 +131,7 @@ Next we will recalculate the branches and nodes for the region using the contour
 
 ![Media6 (2)](https://user-images.githubusercontent.com/37108459/179209183-b100385d-da8f-4463-b7de-c73dfd2f435d.gif)
 ***
-### Topology Parameters
+### 3. Topology Parameters
 Rerun the 'Topology Parameters' tool using the contour grid as the sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
 
     1. Nodes -> Grid Nodes
