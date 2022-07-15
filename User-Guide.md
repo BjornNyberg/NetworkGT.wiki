@@ -17,7 +17,7 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 
 This tutorial is designed to show the main tools and genereal workflow of NetworkGT using a digitized fracture network. 
 
-_It is important to realize that the tutorial does not cover all the available tools (listed above) and does not discuss the theoretical background and considerations that should be used in selecting the different values used in each algorithm. This will hopefully be updated in a future reiteration._
+_Note - It is important to realize that the tutorial does not cover all the available tools (listed above) and does not discuss the theoretical background and considerations that should be used in selecting the different values used in each algorithm. This will hopefully be updated in a future reiteration._
 
 If you require any additional help, please do not hestiate to ask.                         
 
@@ -92,11 +92,11 @@ While the steps above helped us to get an understanding of the study region, we 
 1. The [contour grid](https://github.com/BjornNyberg/NetworkGT/wiki/2.-Sampling-Methods) creates an equally spaced rectangular grid for visualization with each grid containing search radius from it centroid point. This search radius is used to create a circular overlapping sampling area to measure the spatial geometrical and topological variability within a fracture network.
 
 To create this grid, use the 'Contour Grid' tool found under the '2. Sampling' toolbox. Use the following options:
-
     1. Fracture Network or Interpretation Boundary -> Fracture Network
     2. Spacing -> 100
     3. Radius -> 320
-    4. Run
+    4. Grid Within Interpretation Boundary -> Checked
+    5. Run
 
 This says that each grid will be 100mx100m with a search radius from each centroid of 320m which is 2x the fracture network spacing calculated above.  
 
@@ -104,23 +104,14 @@ _Note - The radius needs to be greater than the grid spacing otherwise there wil
 
 _Note2 - We recommend starting with a search radius that is 2x the fracture network spacing although this needs to be adjusted on a case to case basis for artifcats_
 
-2. To prepare the dataset for fluid flow analyses further down in the tutorial, it is wise to calculate the aperture of the fracture lines here before continuing the topological analyses to prevent redoing steps. **Feel free to skip step 2 if fluid flow is not of interest.**
-
-The aperture of the fracture networks is to define the intrinsic permeability and transmisivity in milidarcy's). This information can be defined by the 'Aperture' tool within the '5. Fluid Flow' toolbox that defines the aperature of fractures based on either a scaling relationship to the fracture line lengths or a constant value. _Note that one should also consider the material propoerties of the host rock by adjusting the C coefficenct and the porosity of the fractures._ In this example, we will keep it simple for demonstration purposes and use the default values with the following parameters:
-
-    1. Fracture Network -> Fracture Network
-    2. Run
-
-_Important - Use the original fracture network lines considering aperature is calcualted based on a scaling relationship to fracture line length._
-
-3. Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
+2. Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
 
     1. Network -> Fracture Network
     2. Sample Area -> Grid
     3. Interpretation Boundary -> Interpretation Boundary
     4. Run
 
-4. Rerun the 'Topology Parameters' tool as well using the contour grid as out sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
+3. Rerun the 'Topology Parameters' tool as well using the contour grid as out sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
 
     1. Nodes -> Grid Nodes
     2. Branches -> Grid Branches
@@ -132,16 +123,7 @@ Now we have a contour grid which displays the spatial distribution of a wide var
 
 ## Fluid Flow
 
-As we have previously established based on the geometrical and topological analyses, the Hartland Fracture network has a poor connectivity. Nonetheless, we will continue to use this example to show the fluid flow workflow concept. 
-
-1.  Considering the aperature was previously calcualted on the fracture network, we can directly calculate the permeability tensor. The permeability tensor is a calulcation of the effective permeability (fracture network plus matrix) within a given sample area. It is used to define Kxx, kxy and kyy to each contour grid prior to use in 2D fluid flow simulations. Find the 'Permeability Tensor' tool in the '5. Fluid Flow' toolbox. Use the following parameters:
-
-     1. Branhces -> Grid Branches
-     2. Topology Parameters -> Grid Topology Parameters
-     3. Run
-
-
-
+Under construction...
 
 
 ***
