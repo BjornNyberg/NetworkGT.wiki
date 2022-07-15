@@ -71,11 +71,11 @@ Next we will plot the actual fracture frequency along those grid lines by using 
 
 This will create one line frequency plot at each line. Note that sample #4 running through the center of the map has a mean spacing of roughly 160meters. 
 ***
-### Topological Analysis
+## Topological Analysis
 
 Now that we have established an inital set of geometrical analyses, we will analyse the topology of the fracture network.
-***
-## Branches and Nodes
+
+### Branches and Nodes
 The topology of a fracture network shows information about the arrangment of fractures within a network and its connectivity. To create this information, we first need to split the dataset into a series of branches and nodes. This is achived by the 'Branches and Nodes' tool found within the 4. Topology toolbox. Use the following options:
 
     1. Network -> Fracture Network
@@ -87,7 +87,7 @@ The sample area lets the algorithm know which area to analyze. The interpretatio
 
 ![Media3 (1)](https://user-images.githubusercontent.com/37108459/179208985-30242a40-f547-49d4-b1f9-7c88a007a9b9.gif)
 ***
-## Topological Parameters
+### Topological Parameters
 Once the branches and nodes have been created, we can analyze the statistics and plot the information on ternary plots using the 'Topology Parameters' tool found within the 4. Topology toolbox. Use the following options:
 
     1. Nodes -> Nodes
