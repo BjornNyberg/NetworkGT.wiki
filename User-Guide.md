@@ -39,7 +39,8 @@ The first logical geometrical parameter to analyze is the distribution analysis.
 
 In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures.
 
-_Please note that these figures are interactive and may be downloaded in a number of different formats for post-editing._
+![Media0](https://user-images.githubusercontent.com/37108459/179214003-962b592e-5a19-49a6-89dc-f4137e7d120c.gif)
+
 ***
 
 ### 2. Fracture Orientations
@@ -49,7 +50,10 @@ Another important parameter to analyze is the Rose Diagram that may provide furt
     2. Percentage -> checked
     3. Click Run
 
-In this initial overview, we can perhaps deduce that the Hartland Fracture Network has at least two sets with the main set occuring in the 145 degree bin. 
+In this initial overview, we can perhaps deduce that the Hartland Fracture Network has at least two sets with the main set occuring in the 145 degree bin. These sets may be defined as an attribute to each fracture line by using the 'Define Sets' tool.
+
+![Media2 (1)](https://user-images.githubusercontent.com/37108459/179213806-20d5aaca-fef4-425e-ad09-783996c772b3.gif)
+
 ***
 
 ### 3. Line Grid
@@ -70,7 +74,10 @@ Next we will plot the actual fracture frequency along those grid lines by using 
     3. Combine Plots -> Checked
     4. Click Run
 
-This will create one line frequency plot at each line. Note that sample #4 running through the center of the map has a mean spacing of roughly 160meters. 
+This will create one line frequency plot at each line. Note that sample #4 running through the center of the map has a mean spacing of roughly 160meters.
+
+![Media1 (1)](https://user-images.githubusercontent.com/37108459/179213413-8e69bd83-accd-423b-86f7-46dadf8c6159.gif)
+
 ***
 ## Topological Analysis
 
