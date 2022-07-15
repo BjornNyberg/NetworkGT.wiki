@@ -14,13 +14,21 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 ***
 
 # Getting Started...
-The user guide is currently under construction and will contain a list of videos for each theme. 
-## QGIS Basics
-[![QGIS Basics](https://img.youtube.com/vi/NHolzMgaqwE/0.jpg)](https://www.youtube.com/watch?v=NHolzMgaqwE)
+The tutorial will show the basic workflow of NetworkGT. If you require a detailed overview of all the available tools, please view the links available above. A basic introduction to the QGIS is available [here.](https://www.youtube.com/watch?v=NHolzMgaqwE)
 
-## NetworkGT Installation
-## Digitising 
-## Sampling
+## Download Dataset
+
+For this example, we will use the Hartland Fracture network dataset available for download [here.](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/G8QQJM) This dataset contains two files, 1) the fracture network delineations that map the fracture lines as individual polylines, and 2) the delineations showing the extent of the observable fractures. 
+
+Once downloaded, drag and drop the contents within the QGIS map. You may be asked to transform the datasets on import, select OK.
+
+## Intital Overview
+
+A good habit is to get an initial overview of any dataset by analyzing the geometry and topology of the entire dataset. To do this we will first explore the geometry of the Hartland Fracture Network:
+
+### Geometry
+
+
 ## Geometrical analysis
 ## Topological analysis
 ## Fluid Flow
