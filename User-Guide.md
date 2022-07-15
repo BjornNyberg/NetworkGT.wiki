@@ -37,7 +37,7 @@ The first logical geometrical parameter to analyze is the distribution analysis.
 
     1. Click Run
 
-In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures.
+In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures. Note that in the QGIS dialog window we also recieve  summary statistics for that fracture network. 
 
 ![Media0](https://user-images.githubusercontent.com/37108459/179214003-962b592e-5a19-49a6-89dc-f4137e7d120c.gif)
 
