@@ -28,59 +28,60 @@ A good habit in analzing any new dataset is to get an initial overview of the en
 
 ### Geometry
 
-The first logical geometrical parameter to analyze is the distribution analysis. This plots the cumulative line frequency against fracture length using different size distributions (e.g., negative exponential, power-law, normal, log-normal). Open the 'Distribution Analysis' tool found within the 3. Geometry toolbox and use the default settings:
+1. The first logical geometrical parameter to analyze is the distribution analysis. This plots the cumulative line frequency against fracture length using different size distributions (e.g., negative exponential, power-law, normal, log-normal). Open the 'Distribution Analysis' tool found within the 3. Geometry toolbox and use the default settings:
 
-1. Click Run (lower right hand corner)
+    1. Click Run (lower right hand corner)
 
 In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures.
 
 _Please note that these figures are interactive and may be downloaded in a number of different formats for post-editing._
 
-Another important parameter to analyze is the Rose Diagram that may provide further insightful information to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
+2. Another important parameter to analyze is the Rose Diagram that may provide further insightful information to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
 
-1. Equal Area -> checked
-2. Percentage -> checked
-3. Run
+    1. Equal Area -> checked
+    2. Percentage -> checked
+    3. Run
 
 In this initial overview, we can perhaps deduce that the Hartland Fracture Network has at least two sets with the main set occuring in the 145 degree bin. 
 
-Lastly, to prepare for our eventual contour grid analyses below, we will look at the 'Line Frequency' plots. The line frequency is a cumulative measure of how frequently a fracture line intersects a sample line. The first step in creating a line frequency plot is to create a line grid to sample against the Hartland Fracture Network. To achieve this, open the 'Line Grid' tool found within the 2. Sampling toolbox and select the following options:
+3. To prepare for our contour grid analyses below, we will look at the 'Line Frequency' plots. The line frequency is a cumulative measure of how frequently a fracture line intersects a sample line. The first step in creating a line frequency plot is to create a line grid to sample against the Hartland Fracture Network. To achieve this, open the 'Line Grid' tool found within the 2. Sampling toolbox and select the following options:
 
-1. Spacing -> 500
-2. Rotation -> 55
+    1. Spacing -> 500
+    2. Rotation -> 55
 
 This will create a series of lines at a 55 degree angle at a 500m spacing. The 55 degree angle was chosen considering it is perpendicular to the 145 degree bin observed from the rose diagram plot.
 
-Next we will plot the actual fracture frequency along those grid lines by using the 'Line Frequency' tool found within the 3. Geometry toolbox. Use the following parameters:
+4. Next we will plot the actual fracture frequency along those grid lines by using the 'Line Frequency' tool found within the 3. Geometry toolbox. Use the following parameters:
 
-1. Line Grid -> Line Grid
-2. Fracture Network -> Fracture Network
-3. Combine Plots -> Checked
-4. Run
+    1. Line Grid -> Line Grid
+    2. Fracture Network -> Fracture Network
+    3. Combine Plots -> Checked
+    4. Run
 
 This will create one line frequency plot at each line. Note that sample #4 running through the center of the map has a mean spacing of roughly 160meters. 
 
 ### Topology
 
-The topology of a fracture network shows information about the arrangment of fractures within a network and its connectivity. To create this information, we first need to split the dataset into a series of branches and nodes. This is achived by the 'Branches and Nodes' tool found within the 4. Topology toolbox. Use the following options:
+5. The topology of a fracture network shows information about the arrangment of fractures within a network and its connectivity. To create this information, we first need to split the dataset into a series of branches and nodes. This is achived by the 'Branches and Nodes' tool found within the 4. Topology toolbox. Use the following options:
 
-1. Network -> Fracture Network
-2. Sample Area -> Interpretation Boundary
-3. Interpretation Boundary -> Interpretation Boundary
-4. Run
+    1. Network -> Fracture Network
+    2. Sample Area -> Interpretation Boundary
+    3. Interpretation Boundary -> Interpretation Boundary
+    4. Run
 
 The sample area lets the algorithm know which area to analyze. The interpretation boundary shows the maximum observable extent of mapped fractures which is important in order to statistically account for the unknown information outside that region.
 
-Once the branches and nodes have been created, we can analyze the statistics and plot the information on ternary plots using the 'Topology Parameters' tool found within the 4. Topology toolbox. Use the following options:
+6. Once the branches and nodes have been created, we can analyze the statistics and plot the information on ternary plots using the 'Topology Parameters' tool found within the 4. Topology toolbox. Use the following options:
 
-1. Nodes -> Nodes
-2. Branches -> Branches
-3. Sample Areas -> Interpretation Boundary
-4. Plot -> Checked
+    1. Nodes -> Nodes
+    2. Branches -> Branches
+    3. Sample Areas -> Interpretation Boundary
+    4. Plot -> Checked
 
 Great now we have an initial topological analysis of the Hartland Fracture Network with statistics available in the attribute table of the new vector layer. An initial view of the ternary plots show that the connectivity of the fracture network is rather low (~1 connections/branch). We would expect a fracture network to be fully connected at roughly 1.56. 
 
 ## Spatial Analysis
+
 
 ### Contour Grid
 
