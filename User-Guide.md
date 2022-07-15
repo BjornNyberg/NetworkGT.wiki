@@ -104,7 +104,7 @@ Great now we have an initial topological analysis of the Hartland Fracture Netwo
 While the steps above helped us to get an understanding of the study region, we may be interested in more detail on spatial distribution of geometrical and topological parameters within a fracture network. This is also an important step towards simulating fluid flow across a fracture network. 
 
 ### 1. Contour Grid
-**Task 1.** The [contour grid](https://github.com/BjornNyberg/NetworkGT/wiki/2.-Sampling-Methods) creates an equally spaced rectangular grid for visualization with each grid containing search radius from it centroid point. This search radius is used to create a circular overlapping sampling area to measure the spatial geometrical and topological variability within a fracture network.
+The [contour grid](https://github.com/BjornNyberg/NetworkGT/wiki/2.-Sampling-Methods) creates an equally spaced rectangular grid for visualization with each grid containing search radius from it centroid point. This search radius is used to create a circular overlapping sampling area to measure the spatial geometrical and topological variability within a fracture network.
 
 To create this grid, use the 'Contour Grid' tool found under the '2. Sampling' toolbox. Use the following options:
     1. Fracture Network or Interpretation Boundary -> Fracture Network
