@@ -13,7 +13,7 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 
 ***
 
-# User Guide
+# Getting Started...
 The user guide is currently under construction and will contain a list of videos for each theme. 
 ## QGIS Basics
 [![QGIS Basics](https://img.youtube.com/vi/NHolzMgaqwE/0.jpg)](https://www.youtube.com/watch?v=NHolzMgaqwE)
