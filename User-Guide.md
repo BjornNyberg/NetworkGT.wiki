@@ -14,7 +14,7 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 ***
 
 # Getting Started...
-The tutorial will show the basic workflow of NetworkGT. It does not cover all the available tools which are described in detail above. A basic introduction to the QGIS is available [here.](https://www.youtube.com/watch?v=NHolzMgaqwE) If you require any additional help, please do not hestiate to ask.                         
+The tutorial will show the basic workflow of NetworkGT. It does not cover all the available tools which are described in detail above and assumes that digitization has already been completed. A basic introduction to QGIS and mapping tools is available [here.](https://www.youtube.com/watch?v=NHolzMgaqwE) If you require any additional help, please do not hestiate to ask.                         
 
 ## Download Example Dataset
 
@@ -81,9 +81,44 @@ The sample area lets the algorithm know which area to analyze. The interpretatio
 Great now we have an initial topological analysis of the Hartland Fracture Network with statistics available in the attribute table of the new vector layer. An initial view of the ternary plots show that the connectivity of the fracture network is rather low (~1 connections/branch). We would expect a fracture network to be fully connected at roughly 1.56. 
 
 ## Spatial Analysis
-
+While the steps above helped us to get an understanding of the study region, we may be interested in more detail on spatial distribution of geometrical and topological parameters within a fracture network. This is also an important step towards simulating fluid flow across a fracture network. 
 
 ### Contour Grid
+1. The [contour grid](https://github.com/BjornNyberg/NetworkGT/wiki/2.-Sampling-Methods) creates an equally spaced rectangular grid for visualization with each grid containing search radius from it centroid point. This search radius is used to create a circular overlapping sampling area to measure the spatial geometrical and topological variability within a fracture network.
+
+To create this grid, use the 'Contour Grid' tool found under the '2. Sampling' toolbox. Use the following options:
+
+    1. Fracture Network or Interpretation Boundary -> Fracture Network
+    2. Spacing -> 100
+    3. Radius -> 320
+    4. Run
+
+This says that each grid will be 100mx100m with a search radius from each centroid of 320m which is 2x the fracture network spacing calculated above.  
+
+_**Note - The radius needs to be greater than the grid spacing otherwise there will be no overlap between sampling regions.**_
+
+_**Note2 - We recommend starting with a search radius that is 2x the fracture network spacing although this needs to be adjusted on a case to case basis for artifcats etc..**_
+
+2. Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
+
+    1. Network -> Fracture Network
+    2. Sample Area -> Grid
+    3. Interpretation Boundary -> Interpretation Boundary
+    4. Run
+
+3. Rerun the 'Topology Parameters' tool as well using the contour grid as out sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
+
+    1. Nodes -> Grid Nodes
+    2. Branches -> Grid Branches
+    3. Sample Areas -> Grid
+    4. Run
+
+Now we have a contour grid which displays the spatial distribution of a wide variety of parameters including the number counts of different node and branch types, connections per branch, connections per line, average branch length, average line length, fracture intensity, dimensionless intensity. The initial display shows the connections per branch which is a good indicator for the connectivty of the fracture network (red - high, green - low). For the Hartland Fracture Network, we see that the connectivity is rather poor.
+
+
+## Fluid Flow
+
+
 
 ***
 # External Applications
