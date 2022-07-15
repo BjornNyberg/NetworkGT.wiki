@@ -35,39 +35,40 @@ A good habit in analyzing any new dataset is to get an initial overview of the e
 
 The first logical geometrical parameter to analyze is the distribution analysis. This plots the cumulative line frequency against fracture length using different size distributions (e.g., negative exponential, power-law, normal, log-normal). Open the 'Distribution Analysis' tool found within the 3. Geometry toolbox and use the default settings:
 
-    1. Click Run (lower right hand corner)
+    1. Click Run
 
 In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures.
 
 _Please note that these figures are interactive and may be downloaded in a number of different formats for post-editing._
 ***
 
-### 3. Fracture Orientations
+### 2. Fracture Orientations
 Another important parameter to analyze is the Rose Diagram that may provide further insightful information to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
 
     1. Equal Area -> checked
     2. Percentage -> checked
-    3. Run
+    3. Click Run
 
 In this initial overview, we can perhaps deduce that the Hartland Fracture Network has at least two sets with the main set occuring in the 145 degree bin. 
 ***
 
-### 4. Line Grid
+### 3. Line Grid
 To prepare for our contour grid analyses below, we will look at the 'Line Frequency' plots. The line frequency is a cumulative measure of how frequently a fracture line intersects a sample line. The first step in creating a line frequency plot is to create a line grid to sample against the Hartland Fracture Network. To achieve this, open the 'Line Grid' tool found within the 2. Sampling toolbox and select the following options:
 
     1. Spacing -> 500
     2. Rotation -> 55
+    3. Click Run
 
 This will create a series of lines at a 55 degree angle at a 500m spacing. The 55 degree angle was chosen considering it is perpendicular to the 145 degree bin observed from the rose diagram plot.
 ***
 
-### 5. Line Frequency Analysis
+### 4. Line Frequency Analysis
 Next we will plot the actual fracture frequency along those grid lines by using the 'Line Frequency' tool found within the 3. Geometry toolbox. Use the following parameters:
 
     1. Line Grid -> Line Grid
     2. Fracture Network -> Fracture Network
     3. Combine Plots -> Checked
-    4. Run
+    4. Click Run
 
 This will create one line frequency plot at each line. Note that sample #4 running through the center of the map has a mean spacing of roughly 160meters. 
 ***
@@ -120,7 +121,8 @@ _Note2 - We recommend starting with a search radius that is 2x the fracture netw
 
 ![Media5 (2)](https://user-images.githubusercontent.com/37108459/179209085-ff8dc31a-617d-455d-90d4-17fcb0b7734c.gif)
 ***
-**Task 2.** Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
+### Branches and Nodes
+Next we will recalculate the branches and nodes for the region using the contour grid as our sampling area. Find the 'Branches and Nodes' tool under the 4. Topology toolbox and use the following options:
 
     1. Network -> Fracture Network
     2. Sample Area -> Grid
@@ -129,7 +131,8 @@ _Note2 - We recommend starting with a search radius that is 2x the fracture netw
 
 ![Media6 (2)](https://user-images.githubusercontent.com/37108459/179209183-b100385d-da8f-4463-b7de-c73dfd2f435d.gif)
 ***
-**Task 3.** Rerun the 'Topology Parameters' tool as well using the contour grid as out sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
+### Topology Parameters
+Rerun the 'Topology Parameters' tool using the contour grid as the sampling area. Find the 'Topology Parmeters' tool under the 4. Topology toolbox and use the following options:
 
     1. Nodes -> Grid Nodes
     2. Branches -> Grid Branches
