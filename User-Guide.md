@@ -35,7 +35,8 @@ A good habit in analyzing any new dataset is to get an initial overview of the e
 
 The first logical geometrical parameter to analyze is the distribution analysis. This plots the cumulative line frequency against fracture length using different size distributions (e.g., negative exponential, power-law, normal, log-normal). Open the 'Distribution Analysis' tool found within the 3. Geometry toolbox and use the default settings:
 
-    1. Click Run
+    1. Fracture Network -> Fracture Network
+    2. Click Run
 
 In the Hartland Fracture Network, we observe a power-law distribution in the size of fractures. Note that in the QGIS dialog window we also receive  summary statistics for that fracture network. 
 
@@ -46,9 +47,10 @@ In the Hartland Fracture Network, we observe a power-law distribution in the siz
 ### 2. Fracture Orientations
 Another important parameter to analyze is the Rose Diagram that may provide further insightful to classify sets of different fracture lines. In this example, open the 'Rose Diagram' tool found within the 3. Geometry toolbox and select the following options:
 
-    1. Equal Area -> checked
-    2. Percentage -> checked
-    3. Click Run
+    1. Fracture Network -> Fracture Network
+    2. Equal Area -> checked
+    3. Percentage -> checked
+    4. Click Run
 
 In this initial overview, we can perhaps deduce that the Hartland Fracture Network has at least two sets with the main set occuring in the 145 degree bin. These sets may be defined as an attribute to each fracture line by using the 'Define Sets' tool.
 
@@ -59,9 +61,10 @@ In this initial overview, we can perhaps deduce that the Hartland Fracture Netwo
 ### 3. Line Grid
 To prepare for our contour grid analyses below, we will look at the 'Line Frequency' plots. The line frequency is a cumulative measure of how frequently a fracture line intersects a sample line. The first step in creating a line frequency plot is to create a line grid to sample against the Hartland Fracture Network. To achieve this, open the 'Line Grid' tool found within the 2. Sampling toolbox and select the following options:
 
-    1. Spacing -> 500
-    2. Rotation -> 55
-    3. Click Run
+    1. Fracture Network or Interpretation Boundary -> Fracture Network
+    2. Spacing -> 500
+    3. Rotation -> 55
+    4. Click Run
 
 This will create a series of lines at a 55 degree angle at a 500m spacing. The 55 degree angle was chosen considering it is perpendicular to the 145 degree bin observed from the rose diagram plot.
 ***
