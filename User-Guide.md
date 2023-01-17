@@ -15,7 +15,7 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 
 # Getting Started...
 
-This tutorial is designed to show the main tools and general workflow of the NetworkGT plugin using the Hartland Fracture network dataset. ** The dataset needs to be in a projected coordinate system (e.g. UTM) in order to properly analyze geometrical and topological parameters.** The Hartland Fracture network dataset is already in a projected coordinate system so this step can be skipped.
+This tutorial is designed to show the main tools and general workflow of the NetworkGT plugin using the Hartland Fracture network dataset. **The dataset needs to be in a projected coordinate system (e.g. UTM) in order to properly analyze geometrical and topological parameters.** The Hartland Fracture network dataset used in this tutorial is already provided in a projected coordinate system so this step can be skipped.
 
 _Note - It is important to realize that the tutorial does not cover all the available tools (listed above) and does not discuss the theoretical background and considerations that should be used in selecting the different values used in each algorithm. This will hopefully be updated in a future reiteration._
 
