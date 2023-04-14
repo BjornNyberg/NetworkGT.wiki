@@ -15,6 +15,8 @@ _NetworkGT workflow from digitising, sampling, geometrical analysis, topological
 
 # Getting Started...
 
+Make sure to first install the NetworkGT plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/NetworkGT/wiki/Installation).
+
 To use the NetworkGT tools, a fracture network needs to be digitzed either manually as shown in this tutorial [here](https://www.youtube.com/watch?v=Zer558SnKX4) or by more advanced automated [options](https://github.com/BjornNyberg/NetworkGT/wiki/1.-Digitising-Tools#automated-fracture-digitisation). **It is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze geometrical and topological parameters.** This tutorial is designed to show the main tools and general workflow of the NetworkGT plugin using the Hartland Fracture network dataset.
 
 _Note - It is important to realize that the tutorial does not cover all the available tools (listed above) and does not discuss the theoretical background and considerations that should be used in selecting the different values used in each algorithm. This will hopefully be updated in a future reiteration._
