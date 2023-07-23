@@ -23,4 +23,4 @@ Nyberg, B., Nixon, C.W., Sanderson, D.J., 2018. NetworkGT: A GIS tool for geomet
 
 Check out our [FAQ](https://github.com/BjornNyberg/NetworkGT/wiki/FAQ) wiki page. To report errors, bugs or request new features please submit those [here.](https://github.com/BjornNyberg/NetworkGT/issues)
 
-For additional assistance please directly contact Bjorn Nyberg at bjorn.nyberg@uib.no
+For additional assistance please directly contact Bjorn Nyberg at bjorn.burr.nyberg@gmail.com
